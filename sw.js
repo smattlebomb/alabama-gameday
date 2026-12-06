@@ -1,6 +1,6 @@
 // Service worker: app shell (precache) + images (runtime, cache-first). API JSON is mirrored by the page into the Cache API ("bg-data-v1").
-const VERSION = 'bg-shell-v1';
-const IMG = 'bg-img-v1';
+const VERSION = 'bg-shell-v2';
+const IMG = 'bg-img-v2';
 const SHELL = ['./', 'index.html', 'css/styles.css', 'js/app.js', 'js/team.js', 'js/api.js', 'js/stats.js', 'js/ui.js', 'js/charts.js', 'js/game.js', 'js/odds.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
